@@ -1,6 +1,6 @@
 ## Including styles in your components
 
-For developer ergonimics we separate our CSS from our TS files.  This declutters the TS file and helps with syntax highlighting.  We then leverage [lit-css](https://github.com/bennypowers/lit-css) to import and embed the styles into the component at build time.  When making a new component that contains styles, the component should have a corresponding `.css` file with the identical name as its corresponding `.ts` file.
+For developer ergonomics we separate our CSS from our TS files.  This declutters the TS file and helps with syntax highlighting.  We then leverage [lit-css](https://github.com/bennypowers/lit-css) to import and embed the styles into the component at build time.  When making a new component that contains styles, the component should have a corresponding `.css` file with the identical name as its corresponding `.ts` file.
 
 ### Example
 
