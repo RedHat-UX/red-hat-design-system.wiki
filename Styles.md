@@ -31,7 +31,7 @@ In `rh-footer`, we need to style the nested `<li>` and `<a>` tags within our com
 
 #### Including a lightdom CSS file
 
-By default, all `.css` files are not published in `@rhds/elements`.  This is because the contents of those files are meant to be imported into the web component at build time (see "Including styles in your components" section above).  To enable `.css` files as being able to be packaged add a `-lightdom.css` to the file name.  We include the following publishing pattern in our package.json for this purpose.
+By default, all `.css` files are not published in `@rhds/elements`.  This is because the contents of those files are meant to be imported into the web component at build time (see ["Including styles in your components"](https://github.com/RedHat-UX/red-hat-design-system/wiki/Styles#including-styles-in-your-components) section above).  To enable `.css` files as being able to be packaged add a `-lightdom.css` to the file name.  We include the following publishing pattern in our package.json for this purpose.
 
 ```json
 {
