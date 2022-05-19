@@ -1,1 +1,1 @@
-Welcome to the red-hat-design-system wiki!
+Welcome to the Red Hat Design System wiki!
