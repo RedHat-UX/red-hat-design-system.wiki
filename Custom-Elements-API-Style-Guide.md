@@ -59,3 +59,27 @@ export class RHJazzHandsSelectEvent extends Event {
     7. `disconnectedCallback`
 7. Private and protected methods
 8. Public methods
+
+## JSDoc
+Use [JSDoc](https://jsdoc.app/) to document your classes. Every public method and property should have a docstring. For CSS custom properties, shadow parts, slot names, and events, document those on the class' docblock.
+
+### CSS Custom Properties
+Document all CSS Custom Properties with the `@cssprop` tag using this template:
+```js
+/**
+ * @cssprop {type} --name - description {@default value} {@deprecated reason}
+ */
+```
+where:
+- `type` is a [CSS data type](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Types), and optional if the type is long or unwieldy
+- `--name` is the CSS custom property name
+- `description` is a terse, declarative sentence fragment
+- `value` is the default value (omit the inline tag if not used)
+- `reason` is the reason for deprecation, e.g. "use `--new-name` instead" (omit the inline tag if not used)
+
+### CSS Shadow Parts
+
+### Slots
+
+### Events
+
