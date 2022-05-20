@@ -20,6 +20,56 @@ export class RhFooterBlock extends LitElement {
 }
 ```
 
+## Tokens and Naming Conventions
+
+[Red Hat Design Tokens](https://github.com/RedHat-UX/red-hat-design-tokens)' purpose is bring uniformity of style to the design system while making developers' jobs easier. Lean into it!
+
+### Choosing Variables Names
+- ✅ **DO** use existing token names wherever possible
+- ⚠️ **AVOID** exposing component-specific custom properties
+```css
+/* GOOD */
+border-radius: var(--rh-border-radius-pill, 80px);
+/* BAD */
+border-radius: var(--rh-jazz-hands-border-radius-pill, 80px);
+```
+
+If you _must_ create a new name for your component:
+- ✅ **DO** use *lower-dash-case*
+- ❌ **DON'T** use double-dashes
+- ✅ **DO** extend from the general to the specific, left to right
+- ⚠️ **AVOID** abbreviations or acronyms
+- ⚠️ **AVOID** 'region' names, use slots and parts instead
+```css
+/* GOOD */
+background-color: var(--rh-jazz-hands-closed-background-color, transparent);
+/* BAD */
+background-color: var(--rh-c--jazz-hands__m-lg__BackgroundColor_____RedHat, red);
+```
+
+### Private Variables
+
+You may use "private custom properties" that are assigned to Shadow DOM elements. Assigning them to private elements in this way lets you do more in-css and less in JavaScript while keeping your element's API surface small.
+
+```html
+<header class=${classMap({ mobile })}>
+  <button id="close-button">x</button>
+  <slot name="header"></slot>
+</header>
+```
+```css
+[part="header"] {
+  --offset: var(--rh-space-sm, 8px);
+}
+
+[part="header"].mobile {
+  --offset: var(--rh-space-xs, 4px);
+}
+
+#close-button {
+  margin-inline-start: var(--offset);
+}
+```
 
 ## Lightdom CSS
 
