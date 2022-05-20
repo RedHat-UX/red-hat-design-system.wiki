@@ -48,6 +48,21 @@
     <slot name="header">
   </header>
   ```
+- ✅ DO use single words, lower case
+  ```html
+  <footer part="footer">
+    <slot name="footer"></slot>
+  </header>
+  ```
+- ✅ DO use lower dash-case _only when necessary_
+  ```html
+  <footer part="footer">
+    <slot name="footer-prefix">
+     <rh-icon icon="foot"></rh-icon>
+    </slot>
+    <slot name="footer></slot>
+  </header>
+  ```
 - ❌ DON'T use "heading" as a slot name
   ```html
   <header part="heading">
