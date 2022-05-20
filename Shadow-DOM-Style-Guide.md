@@ -54,3 +54,25 @@
     <slot name="heading">
   </header>
   ```
+
+## Formatting
+Keep attrs inline so long as the line doesn't exceed 80 chars.
+
+For sets of attrs that break lines:
+- Place the ID inline with the tag name
+- Place attrs at 2 indents from the open tag
+- Group related attrs, preferably alphabetically
+- Place children at 1 indent from the open tag
+- For cleaner git diffs, try to use an attr that's unlikely to be removed as the last in a multiline set
+
+```html
+<button id="close-button"
+    aria-hidden=${String(this.disabled)}
+    aria-label="close"
+    ?hidden=${!this.open}
+    @click=${this.onClick}>
+  <slot name="close-button-text"></slot>
+</button>
+```
+    
+    
