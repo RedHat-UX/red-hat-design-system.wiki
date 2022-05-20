@@ -42,3 +42,20 @@ export class RHJazzHandsSelectEvent extends Event {
   }
 }
 ```
+
+## Class Member Ordering
+1. Statics
+2. Public reactive properties
+3. Public fields
+4. Private reactive state
+5. Private fields
+6. Lifecycle methods
+    1. `constructor`
+    2. `connectedCallback`
+    3. `update`
+    4. `render`
+    5. `firstUpdated`
+    6. `updated`
+    7. `disconnectedCallback`
+7. Private and protected methods
+8. Public methods
