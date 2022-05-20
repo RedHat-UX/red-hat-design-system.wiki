@@ -60,7 +60,7 @@
     <slot name="footer-prefix">
      <rh-icon icon="foot"></rh-icon>
     </slot>
-    <slot name="footer></slot>
+    <slot name="footer"></slot>
   </header>
   ```
 - ❌ DON'T use "heading" as a slot name
