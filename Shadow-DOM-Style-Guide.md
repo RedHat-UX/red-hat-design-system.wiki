@@ -29,14 +29,14 @@
 - ✅ DO expose shadow parts for content containers
   ```html
   <header part="header">
-    <slot name="header">
+    <slot name="header"></slot>
   </header>
   ```
 - ⚠️  AVOID exposing shadow parts for 'layout containers'
   ```html
   <div id="container" part="container">
     <header part="header">
-      <slot name="header">
+      <slot name="header"></slot>
     </header>
   </div>
   ```
@@ -45,7 +45,7 @@
 - ✅ DO use "header" as a slot name
   ```html
   <header part="header">
-    <slot name="header">
+    <slot name="header"></slot>
   </header>
   ```
 - ✅ DO use single words, lower case
@@ -54,20 +54,27 @@
     <slot name="footer"></slot>
   </header>
   ```
-- ✅ DO use lower dash-case _only when necessary_
+- ⚠️  AVOID using multiple words, but when you do, use lower-dash-case,
+  and name left-to-right from the general to the specific
   ```html
   <footer part="footer">
     <slot name="footer-prefix">
-     <rh-icon icon="foot"></rh-icon>
+      <rh-icon icon="foot"></rh-icon>
     </slot>
     <slot name="footer"></slot>
   </header>
   ```
 - ❌ DON'T use "heading" as a slot name
   ```html
-  <header part="heading">
-    <slot name="heading">
-  </header>
+  <slot name="heading"></slot>
+  ```
+- ❌ DON'T prefix with the element's name, or include the word `slot`
+  ```html
+  <slot name="rh-header-head-slot"></slot>
+  ```
+- ❌ DON'T use BEM or other complex naming conventions
+  ```html
+  <slot name="rh-header--r--TopLeft__after"></slot>
   ```
 
 ## Formatting

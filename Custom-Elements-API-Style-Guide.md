@@ -78,8 +78,9 @@ where:
 - `reason` is the reason for deprecation, e.g. "use `--new-name` instead" (omit the inline tag if not used)
 
 ### CSS Shadow Parts
+See the [Shadow DOM Style Guide](https://github.com/RedHat-UX/red-hat-design-system/wiki/Shadow-DOM-Style-Guide#parts)
 
 ### Slots
+See the [Shadow DOM Style Guide](https://github.com/RedHat-UX/red-hat-design-system/wiki/Shadow-DOM-Style-Guide#slot-names)
 
 ### Events
-
