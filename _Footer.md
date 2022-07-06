@@ -1,0 +1,1 @@
+Questions? Please contact [design-system@redhat.com](mailto:design-system@redhat.com). Please review our [Code of Conduct](https://github.com/RedHat-UX/red-hat-design-system/blob/main/CODE_OF_CONDUCT.md)
