@@ -1,22 +1,32 @@
 ## Host Attributes
+
+- ✅ **DO** reflect camelCase DOM properties as dash-case attributes
 - ✅ **DO** reflect host attributes that a user would anyways set from the light DOM 
 - ⚠️ **Avoid** reflecting host attributes that expose internal state
 - ❌ **DONT** reflect host attributes that are strictly for the purpose of styling
+  ```typescript
+  // BAD - Don't allow the user to force `mobile` state in a non-mobile viewport 
+  @property({ reflect: true, type: Boolean }) mobile = false;
 
-```ts
-// BAD - Don't allow the user to force `mobile` state in a non-mobile viewport 
-/** Whether the element is in a mobile viewport */
-@property({ reflect: true, type: Boolean }) mobile = false;
+  // GOOD - Allow user to force `open` state by setting an attr, and provide additional visibility via `MutationObserver`
+  /** Whether the dialog is open */
+  @property({ reflect: true, type: Boolean }) open = false;
+  ```
+- ❌ **DONT** prefix boolean attributes and properties with `is`, it's implied
+- ⚠️ **Avoid** using multiple words for public attrs and props
+  ```typescript
+  // BAD - syntactic noise
+  @property({ reflect: true, type: Boolean, attribute: 'is-open-mode' }) isOpenMode = false;
 
-// GOOD - Allow user to force `open` state by setting an attr, and provide additional visibility via `MutationObserver`
-/** Whether the dialog is open */
-@property({ reflect: true, type: Boolean }) open = false;
-```
+  // GOOD - concise user-facing API
+  /** Whether the dialog is open */
+  @property({ reflect: true, type: Boolean }) open = false;
+  ```
 
 For things like `mobile` above, prefer to set a class on a private (i.e. shadow DOM) element:
 
 ```javascript
-#screenSize = new RHDSScreenSizeController(this);
+#screenSize = new ScreenSizeController(this);
 
 render() {
   const { mobile } = this.#screenSize;
