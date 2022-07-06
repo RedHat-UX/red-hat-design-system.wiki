@@ -39,10 +39,10 @@ render() {
 ## Events
 
 - ✅ **DO** extend `Event`
-- ✅ **DO** export your subclassed events
-- ✅ **DO** set state directly on the event
-- ⚠️ **Avoid** reflecting host attributes that expose internal state
-- ❌ **DONT** use `new CustomEvent()` - this is a holdover from before `extends Event` was legal
+- ✅ **DO** export your subclassed events, so that users can `instanceof`
+- ✅ **DO** set state on the event object instead of `detail`, because each event is its own object
+- ❌ **DONT** use `new CustomEvent()` because this is a holdover from before `class extends Event`
+  was legal
 
 ```typescript
 export class RHJazzHandsSelectEvent extends Event {
@@ -59,11 +59,11 @@ export class RHJazzHandsSelectEvent extends Event {
 
 - ✅ **DO** write one element class per file
 - ✅ **DO** use ECMAScript `#private` fields and methods
-- ✅ **DO** use TypeScript's `protected` keyword
-- ✅ **DO** use TypeScript's `override` keyword
-- ⚠️ **Avoid** using the TypeScript `private` keyword.
-  Exception: decorated private members, but in that case consider refactoring
-- ❌ **DONT** use `_` prefix to simulate privacy
+- ✅ **DO** use TypeScript's `protected` keyword, because it communicates intent to users
+- ✅ **DO** use TypeScript's `override` keyword, because it can surface more compile-time errors
+- ⚠️ **Avoid** using the TypeScript `private` keyword, because ECMA `#private` is now available at
+  the language level Exception: decorated private members, but in that case consider refactoring
+- ❌ **DONT** use `_` prefix to simulate privacy, because there are now language features for that
 
 ### Ordering
 
@@ -129,5 +129,3 @@ See the [Shadow DOM Style Guide](https://github.com/RedHat-UX/red-hat-design-sys
 
 ### Slots
 See the [Shadow DOM Style Guide](https://github.com/RedHat-UX/red-hat-design-system/wiki/Shadow-DOM-Style-Guide#slot-names)
-
-### Events
