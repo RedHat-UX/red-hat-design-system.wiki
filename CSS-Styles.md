@@ -1,6 +1,9 @@
 ## Including styles in your components
 
-For developer ergonomics we separate our CSS from our TS files.  This declutters the TS file and helps with syntax highlighting.  We then leverage [lit-css](https://github.com/bennypowers/lit-css) to import and embed the styles into the component at build time.  When making a new component that contains styles, the component should have a corresponding `.css` file with the identical name as its corresponding `.ts` file.
+For developer ergonomics we separate our CSS from our TS files. This declutters the TS file and
+helps with syntax highlighting. We then use [lit-css][litcss] to import and embed the styles into
+the component at build time. When making a new component that contains styles, the component should
+have a corresponding `.css` file with the identical name as its corresponding `.ts` file.
 
 ### Example
 
@@ -11,7 +14,8 @@ rh-footer/
 ```
 
 rh-footer-block.ts
-```ts
+
+```typescript
 import style from './rh-footer-block.css';
 
 export class RhFooterBlock extends LitElement {
@@ -22,34 +26,39 @@ export class RhFooterBlock extends LitElement {
 
 ## Tokens and Naming Conventions
 
-[Red Hat Design Tokens](https://github.com/RedHat-UX/red-hat-design-tokens)' purpose is bring uniformity of style to the design system while making developers' jobs easier. Lean into it!
+[Red Hat Design Tokens][tokens]' purpose is bring uniformity of style to the design system while
+making developers' jobs easier. Lean into it!
 
 ### Choosing Variables Names
 - ✅ **DO** use existing token names wherever possible
-- ⚠️ **AVOID** exposing component-specific custom properties
-```css
-/* GOOD */
-border-radius: var(--rh-border-radius-pill, 80px);
-/* BAD */
-border-radius: var(--rh-jazz-hands-border-radius-pill, 80px);
-```
+- ⚠️ **AVOID** exposing component-specific custom properties where design tokens already exist
+  ```css
+  /* GOOD */
+  border-radius: var(--rh-border-radius-pill, 80px);
+  /* BAD */
+  border-radius: var(--rh-jazz-hands-border-radius-pill, 80px);
+  ```
 
 If you _must_ create a new name for your component:
+
 - ✅ **DO** use *lower-dash-case*
+- ✅ **DO** prefix the custom property with the element name
 - ❌ **DON'T** use double-dashes
 - ✅ **DO** extend from the general to the specific, left to right
 - ⚠️ **AVOID** abbreviations or acronyms
 - ⚠️ **AVOID** 'region' names, use slots and parts instead
-```css
-/* GOOD */
-background-color: var(--rh-jazz-hands-closed-background-color, transparent);
-/* BAD */
-background-color: var(--rh-c--jazz-hands__m-lg__BackgroundColor_____RedHat, red);
-```
+  ```css
+  /* GOOD */
+  background-color: var(--rh-jazz-hands-closed-background-color, transparent);
+  /* BAD */
+  background-color: var(--rh-c--jazz-hands__m-lg__BackgroundColor_____RedHat, red);
+  ```
 
 ### Private Variables
 
-You may use "private custom properties" that are assigned to Shadow DOM elements. Assigning them to private elements in this way lets you do more in-css and less in JavaScript while keeping your element's API surface small.
+You may use "private custom properties" that are assigned to Shadow DOM elements. Assigning them to
+private elements in this way lets you do more in-css and less in JavaScript while keeping your
+element's API surface small.
 
 ```html
 <header class=${classMap({ mobile })}>
@@ -57,6 +66,7 @@ You may use "private custom properties" that are assigned to Shadow DOM elements
   <slot name="header"></slot>
 </header>
 ```
+
 ```css
 [part="header"] {
   --offset: var(--rh-space-sm, 8px);
@@ -73,15 +83,25 @@ You may use "private custom properties" that are assigned to Shadow DOM elements
 
 ## Lightdom CSS
 
-While we encourage developers to style components using the built in scoping method, (i.e. using the styles class field) occasionally we need to include page level styles to target elements that we are unable to style from within the component.  We refer to these as "lightdom styles" or "lightdom CSS".
+While we encourage developers to style components using the built in scoping method, (i.e. using the
+styles class field) occasionally we need to include page level styles to target elements that we are
+unable to style from within the component.  We refer to these as "lightdom styles" or "lightdom
+CSS".
 
-#### Example
+### Example
 
-In `rh-footer`, we need to style the nested `<li>` and `<a>` tags within our component to maintain semantic lists. In web components, we are currently unable to style slotted elements that are not that direct children of a component using the `::slotted()` sudo selector.  To solve this we include a file called `rh-footer-lightdom.css`.
+In `rh-footer`, we need to style the nested `<li>` and `<a>` tags within our component to maintain
+semantic lists. In web components, we are currently unable to style slotted elements that are not
+that direct children of a component using the `::slotted()` sudo selector.  To solve this we include
+a file called `rh-footer-lightdom.css`.
 
-#### Including a lightdom CSS file
+### Including a lightdom CSS file
 
-By default, all `.css` files are not published in `@rhds/elements`.  This is because the contents of those files are meant to be imported into the web component at build time (see ["Including styles in your components"](https://github.com/RedHat-UX/red-hat-design-system/wiki/Styles#including-styles-in-your-components) section above).  To enable `.css` files as being able to be packaged add a `-lightdom.css` to the file name.  We include the following publishing pattern in our package.json for this purpose.
+By default, all `.css` files are not published in `@rhds/elements`.  This is because the contents of
+those files are meant to be imported into the web component at build time (see ["Including styles in
+your components"](Styles#including-styles-in-your-components) section above).  To enable `.css`
+files as being able to be packaged add a `-lightdom.css` to the file name.  We include the following
+publishing pattern in our package.json for this purpose.
 
 ```json
 {
@@ -93,3 +113,6 @@ By default, all `.css` files are not published in `@rhds/elements`.  This is bec
 ```
 
 Make sure that you include instructions for adding this lightdom css file in the documentation for the component.
+
+[tokens]: https://github.com/RedHat-UX/red-hat-design-tokens
+[litcss]: https://github.com/bennypowers/lit-css
