@@ -8,6 +8,7 @@
 
   [CSS](CSS-Styles)
 
+  [JSDoc](JSDoc)
 
 ## Contributor Guidelines
 

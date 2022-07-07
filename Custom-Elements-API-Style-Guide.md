@@ -2,6 +2,7 @@
 
 - ✅ **DO** reflect camelCase DOM properties as dash-case attributes
 - ✅ **DO** reflect host attributes that a user would anyways set from the light DOM 
+- ✅ **DO** use [JSDoc](JSDoc) to document all public properties
 - ⚠️ **Avoid** reflecting host attributes that expose internal state
 - ❌ **DONT** reflect host attributes that are strictly for the purpose of styling
   ```typescript
@@ -9,7 +10,6 @@
   @property({ reflect: true, type: Boolean }) mobile = false;
 
   // GOOD - Allow user to force `open` state by setting an attr, and provide additional visibility via `MutationObserver`
-  /** Whether the dialog is open */
   @property({ reflect: true, type: Boolean }) open = false;
   ```
 - ❌ **DONT** prefix boolean attributes and properties with `is`, it's implied
@@ -19,7 +19,6 @@
   @property({ reflect: true, type: Boolean, attribute: 'is-open-mode' }) isOpenMode = false;
 
   // GOOD - concise user-facing API
-  /** Whether the dialog is open */
   @property({ reflect: true, type: Boolean }) open = false;
   ```
 
@@ -43,17 +42,16 @@ render() {
 - ✅ **DO** set state on the event object instead of `detail`, because each event is its own object
 - ❌ **DONT** use `new CustomEvent()` because this is a holdover from before `class extends Event`
   was legal
-
-```typescript
-export class RHJazzHandsSelectEvent extends Event {
-  constructor(
-    /** The Jazz era selected */
-    public era: 'ragtime'|'golden'|'smooth'
-  ) {
-    super('select');
+  ```typescript
+  export class RHJazzHandsSelectEvent extends Event {
+    constructor(
+      /** The Jazz era selected */
+      public era: 'ragtime'|'golden'|'smooth'
+    ) {
+      super('select');
+    }
   }
-}
-```
+  ```
 
 ## Class Members
 
@@ -97,35 +95,4 @@ List **private and protected methods** before **public methods** to make the pub
 easier to find - simply navigate to the end of the file.
 
 ## JSDoc
-
-Use [JSDoc](https://jsdoc.app/) to document your classes. Every public method and property should
-have a docstring. For CSS custom properties, shadow parts, slot names, and events, document those on
-the class' docblock.
-
-### CSS Custom Properties
-
-Document all CSS Custom Properties with the `@cssprop` tag using this template:
-```javascript
-/**
- * @cssprop {type} --name - description {@default `value`} {@deprecated reason}
- */
-```
-
-where:
-
-- `type` is a [CSS data type](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Types), and
-  optional if the type is long or unwieldy
-- `--name` is the CSS custom property name
-- `description` is a terse, declarative sentence fragment
-- `value` is the default value (omit the inline tag if not used), surrounded by backticks
-- `reason` is the reason for deprecation, e.g. "use `--new-name` instead" (omit the inline tag if
-  not used)
-
-Be aware that the `@default` and `@value` inline tags are non-standard JSDoc, which we parse with
-our own analyzer plugin.
-
-### CSS Shadow Parts
-See the [Shadow DOM Style Guide](https://github.com/RedHat-UX/red-hat-design-system/wiki/Shadow-DOM-Style-Guide#parts)
-
-### Slots
-See the [Shadow DOM Style Guide](https://github.com/RedHat-UX/red-hat-design-system/wiki/Shadow-DOM-Style-Guide#slot-names)
+Moved to [JSDoc](JSDoc).
