@@ -1,3 +1,22 @@
+## Getting Started
+
+**👉 Hey you! Yeah, you! 👈**
+
+Before you get started working with CSS, set up your editor with [Stylelint](https://stylelint.io).
+And be sure to configure your code editor to **fix linting errors on save**.
+
+- For Microsoft VS Code: [vscode-stylelint](https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint), And setup autofix with [`source.fixAll.stylelint`](https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint#editor.codeactionsonsave)
+- For Neovim: [stylelint-lsp](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#stylelint_lsp), and setup autofix with [`lsp-format.nvim`](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#stylelint_lsp)
+
+Doing so provides you and your teammates with many benefits, including:
+- automatically validating and updating token values whenever they're updating
+- automatic CSS formatting
+- unified code standards
+
+Would you like to contribute to our CSS code standards? [Open a PR to update them](https://github.com/RedHat-UX/red-hat-design-system/edit/main/.stylelintrc.yml),
+and be sure to explain the reasons for your changes in your PR description,
+so your colleagues can digest them.
+
 ## Including styles in your components
 
 For developer ergonomics we separate our CSS from our TS files. This declutters the TS file and
