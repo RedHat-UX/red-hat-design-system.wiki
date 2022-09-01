@@ -24,6 +24,6 @@ Following this checklist will provide a good accessibility baseline for products
 Below are a handful of very basic checks you can easily add to your design process to make sure your designs are as inclusive to all users as possible.
 
 #### Overall
-[] I’ve used the same design patterns to solve the same problems.
-[] I’ve ensured the same content is available across different devices and platforms.
+[ ] I’ve used the same design patterns to solve the same problems.
+[ ] I’ve ensured the same content is available across different devices and platforms.
 
