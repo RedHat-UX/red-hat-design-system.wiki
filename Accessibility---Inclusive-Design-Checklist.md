@@ -27,3 +27,11 @@ Below are a handful of very basic checks you can easily add to your design proce
 * [ ] I’ve used the same design patterns to solve the same problems.
 * [ ] I’ve ensured the same content is available across different devices and platforms.
 
+#### Color
+* [ ] I have not relied on color alone to provide meaning or for differentiation of visual elements ([1.4.1](https://www.w3.org/WAI/WCAG21/quickref/?showtechniques=111#use-of-color)).
+* [ ] I have ensured that text and interactive elements meet contrast ratio requirements ([1.4.3](https://www.w3.org/WAI/WCAG21/quickref/?showtechniques=111#contrast-minimum)).
+  * [ ] All regular-sized text meets 4.5:1 color contrast ratios with its background.
+  * [ ] UI elements and large text meet 3:1 color contrast ratios with the background.
+  * [ ] Interactive elements, like link text, are differentiated enough from non-interactive elements through a 3:1 color contrast ratio.
+
+
