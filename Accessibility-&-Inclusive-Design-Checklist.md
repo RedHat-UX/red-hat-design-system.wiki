@@ -6,19 +6,26 @@ Following this checklist will provide a good accessibility baseline for products
 * [I'm a developer](#im-a-developer)
 * [I'm a QA engineer](#im-a-qa-engineer)
 
+
 ## I'm a designer
 
 ### Designer tools
 
-* For checking color contrast, we recommend using:
-  * [WebAIM’s contrast checker](https://webaim.org/resources/contrastchecker/)
-  * [Colour Contrast Checker](https://colourcontrast.cc/)
-  * [Color Contrast Checker for Figma](https://www.figma.com/community/plugin/733159460536249875/A11y---Color-Contrast-Checker)
-  * [Stark plugin for Adobe XD](https://www.getstark.co/blog/introducing-stark-for-adobe-xd)
-* For checking color use and color blindness, we recommend using:
-  * [Sim Daltonism app (for Mac)](https://apps.apple.com/us/app/sim-daltonism/id693112260?mt=12)
-  * [Color Oracle](https://colororacle.org/)
-  * [Color Blind for Figma](https://www.figma.com/community/plugin/733343906244951586/Color-Blind)
+#### Color contrast
+For checking color contrast, we recommend using:
+
+* [WebAIM’s contrast checker](https://webaim.org/resources/contrastchecker/)
+* [Colour Contrast Checker](https://colourcontrast.cc/)
+* [Color Contrast Checker for Figma](https://www.figma.com/community/plugin/733159460536249875/A11y---Color-Contrast-Checker)
+* [Stark plugin for Adobe XD](https://www.getstark.co/blog/introducing-stark-for-adobe-xd)
+
+#### Color use and color blindness
+For checking color use and color blindness, we recommend using:
+
+* [Sim Daltonism app (for Mac)](https://apps.apple.com/us/app/sim-daltonism/id693112260?mt=12)
+* [Color Oracle](https://colororacle.org/)
+* [Color Blind for Figma](https://www.figma.com/community/plugin/733343906244951586/Color-Blind)
+
 
 ### Basic manual checks
 Below are a handful of very basic checks you can easily add to your design process to make sure your designs are as inclusive to all users as possible.
