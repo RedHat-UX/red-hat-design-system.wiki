@@ -15,7 +15,7 @@ Following this checklist will provide a good accessibility baseline for products
   * [Colour Contrast Checker](https://colourcontrast.cc/)
   * [Color Contrast Checker for Figma](https://www.figma.com/community/plugin/733159460536249875/A11y---Color-Contrast-Checker)
   * [Stark plugin for Adobe XD](https://www.getstark.co/blog/introducing-stark-for-adobe-xd)
-* or checking color use and color blindness, we recommend using:
+* For checking color use and color blindness, we recommend using:
   * [Sim Daltonism app (for Mac)](https://apps.apple.com/us/app/sim-daltonism/id693112260?mt=12)
   * [Color Oracle](https://colororacle.org/)
   * [Color Blind for Figma](https://www.figma.com/community/plugin/733343906244951586/Color-Blind)
