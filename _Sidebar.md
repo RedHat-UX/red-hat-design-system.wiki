@@ -10,6 +10,8 @@
 
   [JSDoc](JSDoc)
 
+  [Accessibility](Accessibility-&-Inclusive-Design-Checklist)
+
 ## Contributor Guidelines
 
   [Pull Request Review](Pull-Request-Review-Guide)
