@@ -1,6 +1,6 @@
 Following this checklist will provide a good accessibility baseline for products and features. This baseline will help catch a significant portion of accessibility issues before products go live. Which will help ensure that our products are accessible to as many people as possible.
 
-## What’s your role at Red Hat?
+## What’s your role?
 
 * [I'm a designer](#im-a-designer)
 * [I'm a developer](#im-a-developer)
