@@ -43,6 +43,42 @@ export class RhFooterBlock extends LitElement {
 }
 ```
 
+## Using CSS Variables
+
+When writing component CSS, care must be taken to avoid preventing user customization. Use the
+cascade and the inheriting nature of custom properties to your users' advantage.
+
+- ✅ **DO** define variables as defaults, so that user preferences are respected
+  ```css
+  #label {
+    color: var(--rh-jazz-hands-label-color, hotpink);
+  }
+  ```
+- ❌ **DON'T** assign variables meant for user customization on the `:host`, as this will override
+  user preferences
+  ```css
+  :host {
+    --rh-jazz-hands-label-color: hotpink;
+  }
+
+  #label {
+    color: var(--rh-jazz-hands-label-color);
+  }
+  ```
+- ✅ **DO** assign [private variables](#private-variables) on the host, since they are not meant to 
+  be customized:
+  ```css
+  :host {
+    --_label-font-size: var(--rh-font-size-heading-sm, 1.5rem);
+  }
+
+  #label {
+    font-size: var(--_label-font-size);
+  }
+  ```
+- ⚠️ **AVOID** needlessly defining private variables, use token values directly when needed.
+
+
 ## Tokens and Naming Conventions
 
 [Red Hat Design Tokens][tokens]' purpose is bring uniformity of style to the design system while
