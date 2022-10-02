@@ -43,7 +43,6 @@ export class RhFooterBlock extends LitElement {
 }
 ```
 
-<a id="#using-css-variables"></a>
 ## Defining CSS Variables
 
 When writing component CSS, care must be taken to avoid preventing user customization. Use the
