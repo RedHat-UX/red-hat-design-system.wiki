@@ -15,3 +15,5 @@
 ## Contributor Guidelines
 
   [Pull Request Review](Pull-Request-Review-Guide)
+  
+  [Writing Changesets](Changesets)
