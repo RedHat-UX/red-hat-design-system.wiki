@@ -17,7 +17,10 @@ package, along with examples. For major releases, they should provide a mini
 migration guide in the form of before and after snippets. In single package
 repos, changesets should always refer to the components they change.
 
-❌ Bad: Which component changed? How does the user opt in to the close button back?
+### Breaking Changes
+
+❌ Bad: Which component changed? How does the user opt in to the close button back? Use of present tense
+
 ```md
 ---
 "@rhds/elements": major
@@ -61,6 +64,56 @@ After:
 ```
 
 For more information, read the [alert docs](https://ux.redhat.com/components/alert).
+~~~
+
+### Relevant Information
+
+The audience for changelogs are *package consumers* i.e. web developers using
+our web components to build pages, patterns, and apps, or designers using our
+kits to build designs. As such, information about internal private technological changes to components should be omitted from changesets.
+
+❌ Bad: Unnecessary detail about private APIs
+
+```md
+Changes private methods from typescript `private` modifier to ecmascript
+`#private` and removes `@bound` decorator.
+```
+
+✅ Good: Describes user-facing benefits; uses past tense
+
+```md
+Improved performance and maintainability of `<rh-icon>` and `<rh-button>`.
+```
+
+Certain internal changes, like which web component library to use, do have
+user-facing consequences, so those need to be explained:
+
+~~~md
+---
+"@rhds/elements": major
+---
+
+Migrated all elements from `LitElement` to `FASTElement`. Several common
+component APIs have changed as a result.
+Before:
+
+```js
+await rhButton.updateComplete;
+// async updates to rhButton are now complete
+if (rhButton.diabled) {...}
+```
+
+After:
+
+```js
+import { DOM } from '@fast/element';
+await DOM.nextUpdate();
+// async updates to all FASTElements are now complete
+if (rhButton.disabled) {...}
+```
+
+Read more about [FAST](https://fast.design) on their docs.
+
 ~~~
 
 ## Semantic Versions
