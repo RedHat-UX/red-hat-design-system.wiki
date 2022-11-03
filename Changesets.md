@@ -17,6 +17,29 @@ package, along with examples. For major releases, they should provide a mini
 migration guide in the form of before and after snippets. In single package
 repos, changesets should always refer to the components they change.
 
+### Style
+
+Follow these conventions to maintain a consistent voice in design system changelogs
+- Use the past tense
+- Refer to elements by tag name, with angle brackets, wrapped in a code element
+- Be specific about how changes affect users, but not about how they were implemented
+- Avoid use of headings
+- Refer to elements inline or at the start of a line followed by a colon.
+- Refer to elements by their tagname, unless specifically referring to the class constuctor
+
+Bad:
+```md
+### Changes In New Version
+Fixing accessibility
+### Other changes
+makes RhCircle circumference twice it's radius times pi
+```
+Good:
+```md
+Fixed `<rh-alert>` screen reader text to describe the state of the alert
+Corrected the geometry in `<rh-circle>`
+```
+
 ### Breaking Changes
 
 ❌ Bad: Which component changed? How does the user opt in to the close button back? Use of present tense
