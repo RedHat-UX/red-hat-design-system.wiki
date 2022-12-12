@@ -1,3 +1,6 @@
+> Looking for advice on writing base classes vs subclasses? See [Base 
+> Classes](Base-Classes.md)
+
 ## Host Attributes
 
 - ✅ **DO** reflect camelCase DOM properties as dash-case attributes

@@ -2,6 +2,8 @@
 
 ## Developer Guidelines
 
+  [Base Classes](Base-Classes)
+
   [Custom Elements](Custom-Elements-API-Style-Guide)
 
   [Shadow DOM](Shadow-DOM-Style-Guide)
