@@ -36,6 +36,11 @@ In cases like these, in order to prevent confusion and awkward situations in
 which a breaking change is required on the base class in order to issue a patch 
 release on the subclass, we should abide by a few principles:
 
+### Class Inheritance should be a feature of design discussions
+
+If an element exists in both design systems, then discussion of fields, types, 
+and shared templates and behaviours should feature in design-level discussions.
+
 ### Base classes should be abstract
 
 Base classes should have the TypeScript [`abstract`][abstract] keyword applied 
