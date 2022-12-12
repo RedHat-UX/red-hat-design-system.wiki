@@ -68,5 +68,26 @@ them, the subclasses must. The more complicated these methods get, the more we
 should consider moving them to a reactive controller. Accessibility concerns 
 should ideally be handled inside `InternalsController` or a subclass thereof.
 
+### Base class templates may expose template hooks
+
+Consider this example:
+
+```ts
+export abstract class BaseThing extends LitElement {
+  protected renderBeforeContentSlot?(): TemplateResult;
+  protected renderAfterContentSlot?(): TemplateResult;
+  protected renderContentSlot?(): TemplateResult;
+  render(): TemplateResult {
+    return `
+      <div id="container">${this.renderBeforeContentSlot?.()}${this.renderContentSlot?() ?? html`
+        <slot></slot>`}${this.renderAfterContentSlot?.()}
+      </div>
+    `;
+  }
+}
+```
+
+This approach should not be taken without due consideration.
+
 [v4]: https://patternfly.org/v4
 [pfe]: https://patternflyelements.org
