@@ -99,4 +99,5 @@ If you’re willing to go a little further to ensure your designs are inclusive,
 
 ## I'm a developer
 
-WIP
+### Typography
+* [ ] The page respects [user font-size preferences](Root-Font-Size).
