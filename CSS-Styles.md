@@ -112,11 +112,13 @@ If you _must_ create a new name for your component:
 ### Private Variables
 
 You may use "private custom properties" that are assigned to Shadow DOM elements. Assigning them to
-private elements in this way lets you do more in-css and less in JavaScript while keeping your
+private elements in this way lets you do more in css and less in JavaScript while keeping your
 element's API surface small.
 
+These "private" variables should begin with an underscore and should avoid including the custom element name.
+
 ```html
-<header class=${classMap({ mobile })}>
+<header>
   <button id="close-button">x</button>
   <slot name="header"></slot>
 </header>
@@ -124,15 +126,15 @@ element's API surface small.
 
 ```css
 [part="header"] {
-  --offset: var(--rh-space-sm, 8px);
+  --_offset: var(--rh-space-sm, 8px);
 }
 
 [part="header"].mobile {
-  --offset: var(--rh-space-xs, 4px);
+  --_offset: var(--rh-space-xs, 4px);
 }
 
 #close-button {
-  margin-inline-start: var(--offset);
+  margin-inline-start: var(--_offset);
 }
 ```
 
