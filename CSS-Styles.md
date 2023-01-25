@@ -43,6 +43,32 @@ export class RhFooterBlock extends LitElement {
 }
 ```
 
+### Sharing Stylesheets
+We have observed that sharing stylesheets by importing them twice can cause 
+problems when bundling both importers using esbuild. To avoid this problem, 
+share stylesheets by refering to the base class' reference;
+
+❌ Will Break the Bundle:
+```js
+import baseStyles from './BaseStyles.css';
+import styles from './rh-foo.css';
+
+@customElement('rh-jazz-hands')
+export class RhJazzHands extends BaseJazzHands {
+  static readonly styles = [baseStyles, styles];
+}
+```
+
+✅ Will Successfully Bundle:
+```js
+import styles from './rh-foo.css';
+
+@customElement('rh-jazz-hands')
+export class RhJazzHands extends BaseJazzHands {
+  static readonly styles = [...BaseJazzHands.styles, styles];
+}
+```
+
 ## Defining CSS Variables
 
 When writing component CSS, care must be taken to avoid preventing user customization. Use the
