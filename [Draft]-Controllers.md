@@ -1,3 +1,7 @@
+##### Table of Contents
+1. [Direction Controller](#direction-controller)
+2. [Screen Size Controller](#screen-size-controller)
+
 ## Direction Controller
 File `lib/DirController.ts`
 
