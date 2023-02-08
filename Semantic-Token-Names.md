@@ -24,6 +24,38 @@ The same relationships can exist for length values:
 --rh-border-width-lg: var(--rh-length-2xs, 3px);
 ```
 
+In our tokens's sources, these relationships are defined using aliases, which 
+look like this ([source][icon-alias]):
+
+```yaml
+color:
+  icon:
+    primary:
+      on-light:
+        $value: '{color.brand.red.on-light}'
+```
+
+Which in turn refers to this alias ([source][red-alias]):
+
+```yaml
+color:
+  brand:
+    red:
+      on-light:
+        $value: '{color.red.500}'
+        $description: Brand red on light background
+```
+
+Which finally resolves to this hex value ([source][red-hex]):
+
+```yaml
+color:
+  red:
+    500:
+      $value: '#ee0000'
+      $description: Brand red (light theme)
+```
+
 ## When to Use Which Names
 When designing workflows, pages, patterns, or elements in RHDS, designers should 
 **prefer to use semantic token names** rather than directly referring to crayon 
@@ -123,4 +155,7 @@ Designers should therefore
 - *never* directly specify a CSS value (like a hex, rgb(), or px length) when a 
   suitable token exists.
 
-[repo]: https://github.com/redhat-ux/red-hat-design-token
+[repo]: https://github.com/redhat-ux/red-hat-design-tokens
+[icon-alias]: https://github.com/RedHat-UX/red-hat-design-tokens/blob/6b499c42171317614c1da6e4bcc45d3a87f81989/tokens/color/icon.yml#L8-L10
+[red-alias]: https://github.com/RedHat-UX/red-hat-design-tokens/blob/6b499c42171317614c1da6e4bcc45d3a87f81989/tokens/color/brand.yml#L40-L42
+[red-hex]: https://github.com/RedHat-UX/red-hat-design-tokens/blob/6b499c42171317614c1da6e4bcc45d3a87f81989/tokens/color/crayon/red.yaml#L18-L20
