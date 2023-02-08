@@ -1,4 +1,8 @@
-# [![Red Hat Design System](https://ux.redhat.com/assets/red-hat-digital-design-system.svg)](https://ux.redhat.com)
+# [![Red Hat Design System][logo]](https://ux.redhat.com)
+
+## Designer Guidelines
+
+  [Semantic Token Names](Semantic-Token-Names)
 
 ## Developer Guidelines
 
@@ -17,5 +21,7 @@
 ## Contributor Guidelines
 
   [Pull Request Review](Pull-Request-Review-Guide)
-  
+
   [Writing Changesets](Changesets)
+
+[logo]: https://ux.redhat.com/assets/red-hat-digital-design-system.svg
