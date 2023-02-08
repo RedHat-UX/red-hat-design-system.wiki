@@ -24,6 +24,8 @@ The same relationships can exist for length values:
 --rh-border-width-lg: var(--rh-length-2xs, 3px);
 ```
 
+### Developing the Tokens
+
 In our tokens's sources, these relationships are defined using aliases, which 
 look like this ([source][icon-alias]):
 
@@ -55,6 +57,9 @@ color:
       $value: '#ee0000'
       $description: Brand red (light theme)
 ```
+
+Designers should be the primary voices in developing the tree of relationships 
+between token names, aliases, and values.
 
 ## When to Use Which Names
 When designing workflows, pages, patterns, or elements in RHDS, designers should 
