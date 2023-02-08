@@ -33,7 +33,7 @@ names, and should **never directly use values** when a suitable token exists.
 a {
   /* ❌ Don't do */
   color: #0066cc;
-  /* ⚠️  Avoid */
+  /* ⚠️ Avoid */
   color: var(--rh-color-blue-400, #0066cc);
   /* ✅ Ideal */
   color: var(--rh-color-interactive-blue-darker, #0066cc);
