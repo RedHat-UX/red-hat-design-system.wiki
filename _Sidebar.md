@@ -1,5 +1,9 @@
 # [![Red Hat Design System][logo]](https://ux.redhat.com)
 
+## Adding New Components
+
+  [Adding New Components](Adding-New-Components)
+
 ## Designer Guidelines
 
   [Semantic Token Names](Semantic-Token-Names)
