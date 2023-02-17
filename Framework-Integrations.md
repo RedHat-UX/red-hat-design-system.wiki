@@ -4,7 +4,7 @@ A (not so) comprehensive list of dos and don'ts for using web components inside 
 
 There are special considerations when using web components inside of a React application. Namely, React uses HTML attributes to pass data from a parent component to a child.  This works for string values but not for booleans, arrays, objects, etc.  Native HTML Elements use attribute values for strings but javascript setters for more complex data.
 
-❌ Don't
+❌ **Don't**
 ```ts
 function App() {
   const [isWarning, setIsWarning] = useState(false);
@@ -20,7 +20,7 @@ The above example will not work due because `isWarning` is a boolean value that 
 
 Similarly with events, React cannot listen for events coming from custom elements because of it's use of the Synthetic Events system.
 
-❌ Don't
+❌ **Don't**
 ```ts
 function App() {
   const [isWarning, setIsWarning] = useState(false);
@@ -36,7 +36,7 @@ function App() {
 
 Lit provides a utility wrapper createComponent which makes a React component wrapper for a custom element class through `@lit-labs/react`. The wrapper correctly passes React props to properties accepted by the custom element and listens for events dispatched by the custom element.
 
-✅ Do
+✅ **Do**
 ```ts
 import * as React from 'react';
 import { createComponent } from '@lit-labs/react';
