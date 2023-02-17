@@ -16,6 +16,8 @@
 
   [Shadow DOM](Shadow-DOM-Style-Guide)
 
+  [HTML Formatting](HTML-Formatting)
+
   [CSS](CSS-Styles)
 
   [JSDoc](JSDoc)
