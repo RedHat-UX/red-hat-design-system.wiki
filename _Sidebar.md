@@ -10,7 +10,7 @@
 
 ## Developer Guidelines
 
-  [Base Classes](Base-Classes)
+  [Accessibility](Accessibility-&-Inclusive-Design-Checklist)
 
   [Custom Elements](Custom-Elements-API-Style-Guide)
 
@@ -22,7 +22,9 @@
 
   [JSDoc](JSDoc)
 
-  [Accessibility](Accessibility-&-Inclusive-Design-Checklist)
+  [Testing](Testing)
+
+  [Base Classes](Base-Classes)
 
 ## Contributor Guidelines
 
