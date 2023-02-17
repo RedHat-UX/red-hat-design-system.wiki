@@ -66,4 +66,4 @@ function App() {
 }
 ```
 
-[pfe-react-wrappers-demo](https://github.com/heyMP/pfe-react-wrappers-demo)
+Visit the [pfe-react-wrappers-demo](https://github.com/heyMP/pfe-react-wrappers-demo).
