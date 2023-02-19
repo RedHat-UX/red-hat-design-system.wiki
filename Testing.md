@@ -16,7 +16,52 @@ blocks contain `async` functions.
 - `async function()` -> actions which change state -> `beforeEach()`
 - `function()` -> no state changes -> `it()`
 
-STUB: how to factor actions in describe blocks.
+With this structure, tests tend to follow the schematic of a typical user action
+
+```gherkin
+Given that the element has the `danger` attribute
+When the user clicks the button
+And the data finishes fetching
+Then the error message should display
+When the user clicks the button
+Then the error message should not display
+```
+```ts
+describe('rh-jazzy-snaps', function() {
+  describe('with `danger` attribute', function() {
+    let element;
+    beforeEach(async function() {
+      element = await createFixture(html`<rh-jazzy-snaps danger></rh-jazzy-snaps>`)
+    });
+    describe('when the user clicks the button', function() {
+      beforeEach(async function() {
+        element.click();
+        await element.updateComplete;
+      });
+      describe('when the data loads', function() {
+        beforeEach(async function() {
+          await oneEvent(element, 'load');
+        });
+        it('shows the error message', function() {
+          expect(element.textContent).to.equal('no bueno!');
+        });
+        describe('when the user clicks the button', function() {
+          beforeEach(async function() {
+            element.click();
+            await element.updateComplete;
+          });
+          it('does not show the error message', function() {
+            expect(element.textContent).to.not.equal('no bueno!');
+          });
+        });
+      });
+    });
+  });
+});
+```
+
+In this way, tests are organized by user action, and actions and assertions are strictly separated.
+When writing these kinds of tests, it's helpful to have some snippets handy.
 
 ## Inspecting Shadow Roots
 
