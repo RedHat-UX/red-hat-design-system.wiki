@@ -182,19 +182,33 @@ a file called `rh-footer-lightdom.css`.
 
 Since lightdom styles are global to the page we need to scope our selectors to our component.
 
-- ✅ **GOOD**
+✅ **GOOD**
 ```css
-:is(rh-footer, rh-footer-universal, rh-global-footer) :is(h1, h2, h3, h4, h5, h6) {
-  font-family: var(--rh-font-family-heading, RedHatDisplay, "Red Hat Display", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans JP", "Noto Sans KR", "Noto Sans Malayalam", "Noto Sans SC", "Noto Sans TC", "Noto Sans Thai", Helvetica, Arial, sans-serif);
-  line-height: var(--rh-line-height-heading, 1.3);
+:is(rh-footer, rh-footer-universal) [slot^="links"] li {
+  margin: 0;
+  padding: 0;
+  display: contents;
+}
+
+:is(rh-footer, rh-footer-universal) [slot^="links"] a {
+  display: block;
+  color: var(--rh-color-text-primary-on-dark, #ffffff) !important;
+  font-size: var(--rh-footer-link-font-size, var(--rh-font-size-body-text-sm, 0.875rem));
 }
 ```
 
-- ❌ **BAD**
+❌ **BAD**
 ```css
-:is(h1, h2, h3, h4, h5, h6) {
-  font-family: var(--rh-font-family-heading, RedHatDisplay, "Red Hat Display", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans JP", "Noto Sans KR", "Noto Sans Malayalam", "Noto Sans SC", "Noto Sans TC", "Noto Sans Thai", Helvetica, Arial, sans-serif);
-  line-height: var(--rh-line-height-heading, 1.3);
+[slot^="links"] li {
+  margin: 0;
+  padding: 0;
+  display: contents;
+}
+
+[slot^="links"] a {
+  display: block;
+  color: var(--rh-color-text-primary-on-dark, #ffffff) !important;
+  font-size: var(--rh-footer-link-font-size, var(--rh-font-size-body-text-sm, 0.875rem));
 }
 ```
 
