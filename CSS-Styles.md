@@ -178,6 +178,26 @@ semantic lists. In web components, we are currently unable to style slotted elem
 that direct children of a component using the `::slotted()` sudo selector.  To solve this we include
 a file called `rh-footer-lightdom.css`.
 
+### Scoping lightdom styles
+
+Since lightdom styles are global to the page we need to scope our selectors to our component.
+
+- ✅ **GOOD**
+```css
+:is(rh-footer, rh-footer-universal, rh-global-footer) :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--rh-font-family-heading, RedHatDisplay, "Red Hat Display", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans JP", "Noto Sans KR", "Noto Sans Malayalam", "Noto Sans SC", "Noto Sans TC", "Noto Sans Thai", Helvetica, Arial, sans-serif);
+  line-height: var(--rh-line-height-heading, 1.3);
+}
+```
+
+- ❌ **BAD**
+```css
+:is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--rh-font-family-heading, RedHatDisplay, "Red Hat Display", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans JP", "Noto Sans KR", "Noto Sans Malayalam", "Noto Sans SC", "Noto Sans TC", "Noto Sans Thai", Helvetica, Arial, sans-serif);
+  line-height: var(--rh-line-height-heading, 1.3);
+}
+```
+
 ### Including a lightdom CSS file
 
 By default, all `.css` files are not published in `@rhds/elements`.  This is because the contents of
