@@ -184,13 +184,13 @@ Since lightdom styles are global to the page we need to scope our selectors to o
 
 ✅ **GOOD**
 ```css
-:is(rh-footer, rh-footer-universal) [slot^="links"] li {
+rh-footer [slot^="links"] li {
   margin: 0;
   padding: 0;
   display: contents;
 }
 
-:is(rh-footer, rh-footer-universal) [slot^="links"] a {
+rh-footer [slot^="links"] a {
   display: block;
   color: var(--rh-color-text-primary-on-dark, #ffffff) !important;
   font-size: var(--rh-footer-link-font-size, var(--rh-font-size-body-text-sm, 0.875rem));
@@ -216,7 +216,7 @@ Since lightdom styles are global to the page we need to scope our selectors to o
 
 By default, all `.css` files are not published in `@rhds/elements`.  This is because the contents of
 those files are meant to be imported into the web component at build time (see ["Including styles in
-your components"](Styles#including-styles-in-your-components) section above).  To enable `.css`
+your components"](#including-styles-in-your-components) section above).  To enable `.css`
 files as being able to be packaged add a `-lightdom.css` to the file name.  We include the following
 publishing pattern in our package.json for this purpose.
 
