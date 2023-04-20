@@ -1,4 +1,4 @@
-Checklist for reviewing docs pages in Docs IA milestone #1
+Checklist for reviewing docs pages in [Docs IA update #1 milestone](https://github.com/RedHat-UX/red-hat-design-system/milestone/4)
 
 ## JSDoc
 - [ ] Element has a JSDoc description and summary (both markdown) that's drafted 
