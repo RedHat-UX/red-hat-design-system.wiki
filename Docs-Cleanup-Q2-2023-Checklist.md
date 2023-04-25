@@ -26,10 +26,10 @@ Checklist for reviewing docs pages in [Docs IA update #1 milestone](https://gith
     **U**! **X**! ..... **DOOOOOOOOTTTTTTTTT**
     {% endsection %}
     ```
-## Guidelines page
+## Guidelines Page
 - [ ] include any guidelines about how to use the component accessibility, for example, if a slot should always have heading inside it.
 
-## Accessibility tab
+## Accessibility Page
 ### Keyboard accessibility (if applicable)
 - [ ] Add a heading for `## Keyboard accessibility`
 - [ ] Ask Corey for the keyboard navigation image, and include the alt text provided.
