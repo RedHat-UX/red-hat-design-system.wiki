@@ -29,6 +29,15 @@ Checklist for reviewing docs pages in [Docs IA update #1 milestone](https://gith
 ## Guidelines Page
 - [ ] include any guidelines about how to use the component accessibility, for example, if a slot should always have heading inside it.
 
+
+## Code Page
+- [ ] remove the following section from the code tab:
+```
+{% renderOverview %}
+  ...
+{% endrenderOverview %}
+```
+
 ## Accessibility Page
 ### Keyboard accessibility (if applicable)
 - [ ] Add a heading for `## Keyboard accessibility`
