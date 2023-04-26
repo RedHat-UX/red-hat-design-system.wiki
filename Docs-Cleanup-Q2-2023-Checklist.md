@@ -31,13 +31,13 @@ Checklist for reviewing docs pages in [Docs IA update #1 milestone](https://gith
 
 
 ## Code Page
+- [ ] Ensure there's a code snippet / usage example
 - [ ] Remove the following section from the code tab:
 ```
 {% renderOverview %}
   ...
 {% endrenderOverview %}
 ```
-- [ ] Ensure there's a code snippet / usage example
 
 ## Accessibility Page
 ### Keyboard accessibility (if applicable)
