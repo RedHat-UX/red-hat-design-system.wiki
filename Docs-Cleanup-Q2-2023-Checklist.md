@@ -39,6 +39,8 @@ Checklist for reviewing docs pages in [Docs IA update #1 milestone](https://gith
 {% endrenderOverview %}
 ```
 
+Note: For elements that have other elements with them, consider [discussion on #948](https://github.com/RedHat-UX/red-hat-design-system/issues/948)
+
 ## Accessibility Page
 ### Keyboard accessibility (if applicable)
 - [ ] Add a heading for `## Keyboard accessibility`
