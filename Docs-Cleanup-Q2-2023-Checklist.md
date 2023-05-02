@@ -38,6 +38,11 @@ Checklist for reviewing docs pages in [Docs IA update #1 milestone](https://gith
   ...
 {% endrenderOverview %}
 ```
+- [ ] Replace with installation section
+```
+{% renderInstallation %}
+{% endrenderInstallation %}
+```
 
 Note: For elements that have other elements with them, consider [discussion on #948](https://github.com/RedHat-UX/red-hat-design-system/issues/948)
 
