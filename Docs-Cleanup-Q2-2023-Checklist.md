@@ -40,10 +40,16 @@ Checklist for reviewing docs pages in [Docs IA update #1 milestone](https://gith
 ```
 - [ ] Replace with installation section
 ```
-{% renderInstallation %}
-{% endrenderInstallation %}
+{% renderInstallation %}{% endrenderInstallation %}
 ```
 
+- [ ] Add basic/default usage
+```{% band header="Usage" %}
+\`\`\`html
+<rh-button>Ok</rh-button>
+\`\`\`
+{% endband %}
+```
 Note: For elements that have other elements with them, consider [discussion on #948](https://github.com/RedHat-UX/red-hat-design-system/issues/948)
 
 ## Accessibility Page
