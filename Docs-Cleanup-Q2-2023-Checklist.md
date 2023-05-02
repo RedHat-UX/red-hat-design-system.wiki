@@ -43,13 +43,13 @@ Checklist for reviewing docs pages in [Docs IA update #1 milestone](https://gith
 {% renderInstallation %}{% endrenderInstallation %}
 ```
 
-- [ ] Add basic/default usage
-```{% band header="Usage" %}
-\`\`\`html
-<rh-button>Ok</rh-button>
-\`\`\`
-{% endband %}
+- [ ] Add basic/default usage:
+<pre>{% band header="Usage" %}
+```html
+&lt;rh-button&gt;Ok&lt;/rh-button&gt;
 ```
+{% endband %}
+</pre>
 Note: For elements that have other elements with them, consider [discussion on #948](https://github.com/RedHat-UX/red-hat-design-system/issues/948)
 
 ## Accessibility Page
