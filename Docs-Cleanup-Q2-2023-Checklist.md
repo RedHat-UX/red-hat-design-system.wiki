@@ -1,5 +1,7 @@
 Checklist for reviewing docs pages in [Docs IA update #1 milestone](https://github.com/RedHat-UX/red-hat-design-system/milestone/4)
 
+Note: Corey is creating XD as as well as Google docs with updated documentation text. When they are ready to go, they get added to the issue and the issue gets a `for dev` tag.
+
 ## JSDoc
 - [ ] Element has a JSDoc description and summary (both markdown) that's drafted 
   or approved by design
