@@ -70,7 +70,7 @@ Note: For elements that have other elements with them, consider [discussion on #
 ``` 
 and follow it with element-specific content related to focus order.
 - [ ] Add the **ARIA Authoring Practices Guide (APG)** section with the following: `{% include 'accessibility/ariaguide.md' %}`
-- [ ] Add the **Web Content Accessibility Guidelines ** section header and blurb with the following: `{% include 'accessibility/wcagguide.md' %}` and the following guidelines, if applicable:
+- [ ] Add the **Web Content Accessibility Guidelines ** section header and blurb with the following: `{% include 'accessibility/wcag.md' %}` and the following guidelines, if applicable:
   - [ ] **SC 2.1.1 Keyboard**: `{% include 'accessibility/2.1.1-A.md' %}`
   - [ ] **SC 2.1.3 Keyboard (No exception)**: `{% include 'accessibility/2.1.3-AAA.md' %}`
   - [ ] **SC 2.4.3 Focus order**: `{% include 'accessibility/2.4.3-A.md' %}`
