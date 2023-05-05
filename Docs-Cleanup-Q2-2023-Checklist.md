@@ -69,8 +69,8 @@ Note: For elements that have other elements with them, consider [discussion on #
 {% include 'accessbility/focusorder.md' %}
 ``` 
 and follow it with element-specific content related to focus order.
-- [ ] Add the **ARIA Authoring Practices Guide (APG)** section with the following: `{% include 'accessbility/ariaguide.html' %}`
-- [ ] Add the **Web Content Accessibility Guidelines ** section header and blurb with the following: `{% include 'accessbility/wcagguide.html' %}` and the following guidelines, if applicable:
+- [ ] Add the **ARIA Authoring Practices Guide (APG)** section with the following: `{% include 'accessbility/ariaguide.md' %}`
+- [ ] Add the **Web Content Accessibility Guidelines ** section header and blurb with the following: `{% include 'accessbility/wcagguide.md' %}` and the following guidelines, if applicable:
   - [ ] **SC 2.1.1 Keyboard**: `{% include 'accessbility/2.1.1-A.md' %}`
   - [ ] **SC 2.1.3 Keyboard (No exception)**: `{% include 'accessbility/2.1.3-AAA.md' %}`
   - [ ] **SC 2.4.3 Focus order**: `{% include 'accessbility/2.4.3-A.md' %}`
