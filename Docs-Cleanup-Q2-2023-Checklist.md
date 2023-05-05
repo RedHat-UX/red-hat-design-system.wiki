@@ -8,6 +8,13 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 - [ ] Element documents **all** css props, including system tokens, but 
   excluding "private" props beginning with `--_`.
 
+## All pages
+- [ ] _**Remove**_ the following from as page as the new related items merge will add it automatically:
+```
+{% include 'feedback.html' %}
+```
+- [ ] If needed, the element's related items section can now by updated by editing `docs/_data/realtedItems.yaml`.
+
 ## Overview Page
 - [ ] Move any descriptive prose for the element which is generally applicable 
   to element JSDoc. Pull it in with `getElementDescription` e.g.
@@ -56,4 +63,16 @@ Note: For elements that have other elements with them, consider [discussion on #
 
 
 ## Accessibility Page
-Hold off on this tab for now. We can add it later.
+- [ ] If a applicable, add the following:
+```
+## Focus order
+{% include 'accessbility/focusorder.md' %}
+``` 
+and follow it with element-specific content related to focus order.
+- [ ] Add the **ARIA Authoring Practices Guide (APG)** section with the following: `{% include 'accessbility/ariaguide.html' %}`
+- [ ] Add the **Web Content Accessibility Guidelines ** section header and blurb with the following: `{% include 'accessbility/wcagguide.html' %}` and the following guidelines, if applicable:
+  - [ ] **SC 2.1.1 Keyboard**: `{% include 'accessbility/2.1.1-A.md' %}`
+  - [ ] **SC 2.1.3 Keyboard (No exception)**: `{% include 'accessbility/2.1.3-AAA.md' %}`
+  - [ ] **SC 2.4.3 Focus order**: `{% include 'accessbility/2.4.3-A.md' %}`
+  - [ ] **SC 2.5.5 Target size (No exception)**: `{% include 'accessbility/2.5.5-AAA.md' %}`
+  - [ ] If there guideline isn't listed above, look for it at `docs/_includes/accessibility`, and if not there, make one in that location, naming it and structuring it similarly to the others already there.
