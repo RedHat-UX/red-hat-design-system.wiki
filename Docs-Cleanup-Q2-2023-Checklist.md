@@ -59,6 +59,22 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 ```
 {% endband %}
 </pre>
+
+- [ ] Make sure the following exist:
+```
+{% renderSlots %}{% endrenderSlots %}
+
+{% renderAttributes %}{% endrenderAttributes %}
+
+{% renderMethods %}{% endrenderMethods %}
+
+{% renderEvents %}{% endrenderEvents %}
+
+{% renderCssParts for='rh-XXX', level=3%}{% endrenderCssParts %}
+
+{% renderCssCustomProperties for='rh-XXX', level=3%}{% endrenderCssCustomProperties %}
+```
+
 Note: For elements that have other elements with them, consider [discussion on #948](https://github.com/RedHat-UX/red-hat-design-system/issues/948)
 
 
