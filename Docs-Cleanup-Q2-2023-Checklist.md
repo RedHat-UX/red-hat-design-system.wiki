@@ -66,13 +66,13 @@ Note: For elements that have other elements with them, consider [discussion on #
 - [ ] If a applicable, add the following:
 ```
 ## Focus order
-{% include 'accessbility/focusorder.md' %}
+{% include 'accessibility/focusorder.md' %}
 ``` 
 and follow it with element-specific content related to focus order.
-- [ ] Add the **ARIA Authoring Practices Guide (APG)** section with the following: `{% include 'accessbility/ariaguide.md' %}`
-- [ ] Add the **Web Content Accessibility Guidelines ** section header and blurb with the following: `{% include 'accessbility/wcagguide.md' %}` and the following guidelines, if applicable:
-  - [ ] **SC 2.1.1 Keyboard**: `{% include 'accessbility/2.1.1-A.md' %}`
-  - [ ] **SC 2.1.3 Keyboard (No exception)**: `{% include 'accessbility/2.1.3-AAA.md' %}`
-  - [ ] **SC 2.4.3 Focus order**: `{% include 'accessbility/2.4.3-A.md' %}`
-  - [ ] **SC 2.5.5 Target size (No exception)**: `{% include 'accessbility/2.5.5-AAA.md' %}`
+- [ ] Add the **ARIA Authoring Practices Guide (APG)** section with the following: `{% include 'accessibility/ariaguide.md' %}`
+- [ ] Add the **Web Content Accessibility Guidelines ** section header and blurb with the following: `{% include 'accessibility/wcagguide.md' %}` and the following guidelines, if applicable:
+  - [ ] **SC 2.1.1 Keyboard**: `{% include 'accessibility/2.1.1-A.md' %}`
+  - [ ] **SC 2.1.3 Keyboard (No exception)**: `{% include 'accessibility/2.1.3-AAA.md' %}`
+  - [ ] **SC 2.4.3 Focus order**: `{% include 'accessibility/2.4.3-A.md' %}`
+  - [ ] **SC 2.5.5 Target size (No exception)**: `{% include 'accessibility/2.5.5-AAA.md' %}`
   - [ ] If there guideline isn't listed above, look for it at `docs/_includes/accessibility`, and if not there, make one in that location, naming it and structuring it similarly to the others already there.
