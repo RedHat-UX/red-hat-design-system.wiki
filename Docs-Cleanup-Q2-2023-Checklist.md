@@ -15,6 +15,10 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 ```
 - [ ] If needed, the element's related items section can now by updated by editing `docs/_data/realtedItems.yaml`.
 
+## All example images
+
+- [ ] You _**DO NOT**_ need to set the `--example-img-max-width` variable on every image anymore. (Now that a CSS fix has been applied, the image size will be automatic.)
+
 ## Overview Page
 - [ ] Move any descriptive prose for the element which is generally applicable 
   to element JSDoc. Pull it in with `getElementDescription` e.g.
