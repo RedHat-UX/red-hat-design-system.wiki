@@ -7,6 +7,16 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
   or approved by design
 - [ ] Element documents **all** css props, including system tokens, but 
   excluding "private" props beginning with `--_`.
+    - element props (e.g. `--rh-avatar-colors`) should be fully documented with defaults and description
+    - system tokens (e.g. `--rh-color-gray-60`) *must not* be fully documented, and should only list the token name
+    ```ts
+    /**
+     * @cssprop {<color>+} --rh-avatar-colors list of colors to use when generating avatars
+     *
+     * @cssprop --rh-color-gray-60
+     */
+    ```
+
 
 ## All pages
 - [ ] _**Remove**_ the following from as page as the new related items merge will add it automatically:
