@@ -26,7 +26,7 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 - [ ] If needed, the element's related items section can now by updated by editing `docs/_data/realtedItems.yaml`.
 
 ## Images
-- all elements should have a `screenshot.png` and `screenshot.svg` for the index listings
+- [ ] All elements should have a `screenshot.png` and `screenshot.svg` for the index listings
 - [ ] You _**DO NOT**_ need to set the `--example-img-max-width` variable on every image anymore. (Now that a CSS fix has been applied, the image size will be automatic.)
 
 ## Overview Page
