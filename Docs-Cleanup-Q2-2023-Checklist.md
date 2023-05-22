@@ -66,12 +66,14 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 {% renderInstallation %}{% endrenderInstallation %}
 ```
 
-- [ ] Add basic/default usage:
-<pre>{% band header="Usage" %}
-```html
-&lt;rh-button&gt;Ok&lt;/rh-button&gt;
-```
-{% endband %}
+- [ ] Add playground element to display basic/default usage:
+<pre>
+{% section headline="Usage" -%}
+  {% playground tagName=tagName %}{% endplayground %}
+  {% cta href="./demo/", target="_blank" %}
+View the demo in a new tab
+  {% endcta %}
+{% endsection %}
 </pre>
 
 - [ ] Make sure the following exist:
