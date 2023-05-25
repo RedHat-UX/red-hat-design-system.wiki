@@ -11,7 +11,7 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
     - system tokens (e.g. `--rh-color-gray-60`) *must not* be fully documented, and should only list the token name
     ```ts
     /**
-     * @cssprop {<color>+} --rh-avatar-colors list of colors to use when generating avatars
+     * @cssprop {<color>} --rh-avatar-colors list of colors to use when generating avatars
      *
      * @cssprop --rh-color-gray-60
      */
