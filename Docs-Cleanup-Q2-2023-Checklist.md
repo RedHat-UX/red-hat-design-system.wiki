@@ -49,6 +49,8 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
     **U**! **X**! ..... **DOOOOOOOOTTTTTTTTT**
     {% endsection %}
     ```
+- [ ] Use the new `{% repoStatus type=Element %}` shortcode to include the "Repo status" table on the page, and update the `repoStatus.csv` file under `docs/_data` if needed.
+
 ## Guidelines Page
 - [ ] Include any guidelines about how to use the component accessibility, for example, if a slot should always have heading inside it.
 
