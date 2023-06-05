@@ -99,7 +99,24 @@ View the demo in a new tab
 ```
 
 Note: For elements that have other elements with them, consider [discussion on #948](https://github.com/RedHat-UX/red-hat-design-system/issues/948)
+```
+<h2>`rh-tabs`:</h2>
+{% renderSlots %}{% endrenderSlots %}
 
+{% renderAttributes%}{% endrenderAttributes %}
+
+{% renderMethods %}{% endrenderMethods %}
+
+{% renderEvents %}{% endrenderEvents %}
+
+{% renderCssCustomProperties for="rh-tabs %}{% endrenderCssCustomProperties %}
+
+{% renderCssParts for="rh-tabs" %}{% endrenderCssParts %}
+
+<h2>`rh-tab`:</h2>
+{% renderSlots  for="rh-tab" %}{% endrenderSlots %}
+...
+```
 
 ## Accessibility Page
 - [ ] If a applicable, add the following:
