@@ -27,7 +27,12 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 
 ## Images
 - [ ] All elements should have a `screenshot.png` and `screenshot.svg` for the index listings
-- [ ] You _**DO NOT**_ need to set the `--example-img-max-width` variable on every image anymore. (Now that a CSS fix has been applied, the image size will be automatic.)
+- [ ] You _**DO NOT**_ need to set the `--example-img-max-width` variable on every image anymore. (Now that a CSS fix has been applied, the image size will be automatic.)  Instead for inline images use the following shortcode:
+```
+{% example palette="none",
+          alt="",
+          src="../footer-anatomy.png" %}
+```
 
 ## Overview Page
 - [ ] Move any descriptive prose for the element which is generally applicable 
