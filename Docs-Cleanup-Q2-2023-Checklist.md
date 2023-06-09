@@ -24,6 +24,7 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 {% include 'feedback.html' %}
 ```
 - [ ] If needed, the element's related items section can now by updated by editing `docs/_data/realtedItems.yaml`.
+- [ ] Remove all `{% section _..._ %}_..._{% endsection %}` shortcodes.
 
 ## Images
 - [ ] All elements should have a `screenshot.png` and `screenshot.svg` for the index listings
@@ -38,21 +39,17 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 - [ ] Move any descriptive prose for the element which is generally applicable 
   to element JSDoc. Pull it in with `getElementDescription` e.g.
     ```njk
-    {% section %}
     ## Overview
     {{ tagName | getElementDescription }}
-    {% endsection %}
     ```
 - [ ] Add any optional, ux-dot site specific content to Usage, under the element 
   description, e.g.
     ```njk
-    {% section %}
     ## Overview
     {{ tagName | getElementDescription }}
     This is an excellent example of using the [foundations](/foundations/), 
     discussed elsewhere on your favourite website and mine: SAY IT WITH ME: 
     **U**! **X**! ..... **DOOOOOOOOTTTTTTTTT**
-    {% endsection %}
     ```
 - [ ] Use the new `{% repoStatus type=Element %}` shortcode to include the "Repo status" table on the page, and update the `repoStatus.csv` file under `docs/_data` if needed.
 
@@ -75,12 +72,11 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 
 - [ ] Add playground element to display basic/default usage:
 <pre>
-{% section headline="Usage" -%}
-  {% playground tagName=tagName %}{% endplayground %}
-  {% cta href="./demo/", target="_blank" %}
+## Usage
+{% playground tagName=tagName %}{% endplayground %}
+{% cta href="./demo/", target="_blank" %}
 View the demo in a new tab
-  {% endcta %}
-{% endsection %}
+{% endcta %}
 </pre>
 
 - [ ] Make sure the following exist:
