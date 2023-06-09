@@ -24,7 +24,7 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
 {% include 'feedback.html' %}
 ```
 - [ ] If needed, the element's related items section can now by updated by editing `docs/_data/realtedItems.yaml`.
-- [ ] Remove all `{% section _..._ %}_..._{% endsection %}` shortcodes.
+- [ ] Remove all `{% section ... %}...{% endsection %}` shortcodes.
 
 ## Images
 - [ ] All elements should have a `screenshot.png` and `screenshot.svg` for the index listings
@@ -52,6 +52,9 @@ Note: Corey is creating XD as as well as Google docs with updated documentation 
     **U**! **X**! ..... **DOOOOOOOOTTTTTTTTT**
     ```
 - [ ] Use the new `{% repoStatus type=Element %}` shortcode to include the "Repo status" table on the page, and update the `repoStatus.csv` file under `docs/_data` if needed.
+
+## Style Page
+<!-- - [ ] On each table, when possible use `{% tokenValue token="--rh-token-name" %}` instead of hardcoded values. -->
 
 ## Guidelines Page
 - [ ] Include any guidelines about how to use the component accessibility, for example, if a slot should always have heading inside it.
