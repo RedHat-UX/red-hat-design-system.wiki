@@ -126,6 +126,8 @@ Note: For elements that have other elements with them, consider [discussion on #
 and follow it with element-specific content related to focus order.
 - [ ] Add the **ARIA Authoring Practices Guide (APG)** section with the following: `{% include 'accessibility/ariaguide.md' %}`
 - [ ] Add the **Web Content Accessibility Guidelines ** section header and blurb with the following: `{% include 'accessibility/wcag.md' %}` and the following guidelines, if applicable:
+  - [ ] **SC 1.2.1 Audio-only and Video-only (Prerecorded)**: `{% include 'accessibility/1.2.1-A.md' %}`
+  - [ ] **SC 1.2.2 SC 1.2.2 Captions (Prerecorded)**: `{% include 'accessibility/1.2.2-A.md' %}`
   - [ ] **SC 1.4.1 Use of color**: `{% include 'accessibility/1.4.1-A.md' %}`
   - [ ] **SC 2.1.1 Keyboard**: `{% include 'accessibility/2.1.1-A.md' %}`
   - [ ] **SC 2.1.3 Keyboard (No exception)**: `{% include 'accessibility/2.1.3-AAA.md' %}`
