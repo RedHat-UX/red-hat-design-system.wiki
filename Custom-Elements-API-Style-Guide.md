@@ -46,7 +46,8 @@ render() {
 - ❌ **DONT** use `new CustomEvent()` because this is a holdover from before `class extends Event`
   was legal
   ```typescript
-  export class RHJazzHandsSelectEvent extends Event {
+  export class JazzHandsSelectEvent extends Event {
+    declare target: RhJazzHands;
     constructor(
       /** The Jazz era selected */
       public era: 'ragtime'|'golden'|'smooth'
@@ -55,6 +56,17 @@ render() {
     }
   }
   ```
+
+When *listening* for events, be sure to check that the event in an instance of 
+the expected event, to prevent name collisions.
+
+```javascript
+#onSelect(event: Event) {
+  if (event instanceof JazzHandsSelectEvent) {
+    this.#swing();
+  }
+}
+```
 
 ## Class Members
 
