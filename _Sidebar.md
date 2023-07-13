@@ -1,4 +1,4 @@
-# [![Red Hat Design System][logo]](https://ux.redhat.com)
+# [Red Hat Design System](https://ux.redhat.com)
 
 ## Adding New Components
 
