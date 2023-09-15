@@ -4,25 +4,25 @@ Red Hat Design System (RHDS) will have planned releases every quarter.
 ## Release naming
 RHDS version 1 and its minor versions’ release names will be based on the [first generation of Pokémon](https://pokemondb.net/evolution#evo-g1), using the following logic:
 
-1. Planned releases will use the lowest level of each Pokémon in alphabetical order (see table below).
+1. Planned releases will use the original, unevolved form of each Pokémon in alphabetical order (see table below).
 2. Any subsequent releases, like hotfixes or unplanned feature releases will be named as the next evolution of the previous Pokémon species.
 
 **Example:**
 
 | Planned release | | Unplanned feature release |
 | -- | -- | -- |
-| <img width="232" alt="image" src="https://github.com/RedHat-UX/red-hat-design-system/assets/1890950/1f8ad2a6-1111-40ab-b9cc-6017ef8d1537">| ⇨ |<img width="232" alt="image" src="https://github.com/RedHat-UX/red-hat-design-system/assets/1890950/4ad17f65-074a-4a05-9ebd-0798775e66b9"> |
+| <img width="232" alt="unevolved Pikachu" src="https://github.com/RedHat-UX/red-hat-design-system/assets/1890950/1f8ad2a6-1111-40ab-b9cc-6017ef8d1537">| ⇨ |<img width="232" alt="evolved Raichu" src="https://github.com/RedHat-UX/red-hat-design-system/assets/1890950/4ad17f65-074a-4a05-9ebd-0798775e66b9"> |
 | Pikachu | | Raichu |
 | v 1.x | | v 1.(x+2) |
 
 ### Why this is cool
-Besides Pokémon being cool, this allows us to give a fun name to a planned release of features without tying the name to a specific version number or using uninspired, boring names, like “Phase 1”.
+Besides Pokémon being cool, this allows us to give a fun name to planned feature releases without tying the name to a specific version number or using uninspired, boring names, like “Phase 1.”
 
 Not tying a release name to a version number is helpful, so that when unexpected minor releases are required between planned releases, we don’t have to shift or rename the planned release.
 
 For example, if we are currently on version 1.0, and the next planned release was named “RHDS version 1.1,” then we’d have to rename the planned release “RHDS version 1.2” if there was a necessary 1.1 release that needed to go out sooner.
 
-Instead, we can name our first release (version 1.0), “RHDS Abra,” and our next planned release would be named “RHDS Bellsprout”—independent of any specific version number. This way if an unplanned release of version 1.1 needed to go out before Bellsprout, it wouldn’t need to be renamed. And, following the naming logic above, version 1.1 would be named “RHDS Kadabra” since it’s the next evolution of the Abra Pokémon.
+Instead, we can name our first release (version 1.0), “RHDS Abra,” and our next planned release would be named “RHDS Bellsprout”—independent of a specific version number. This way, if an unplanned release of version 1.1 needed to go out before Bellsprout, it wouldn’t need to be renamed. And, following the naming logic above, version 1.1 would be named “RHDS Kadabra” since it’s the next evolution of the Abra Pokémon.
 
 ## Table of Pokémon release names
 
@@ -92,4 +92,4 @@ Instead, we can name our first release (version 1.0), “RHDS Abra,” and our n
 | 62 | Venonat | Venomoth |   |
 | 63 | Voltorb | Electrode |   |
 | 64 | Vulpix | Ninetales |   |
-| 65 | Zubat | Golbar |  |
+| 65 | Zubat | Golbat |  |
