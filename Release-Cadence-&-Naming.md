@@ -9,12 +9,10 @@ RHDS version 1 and its minor versions’ release names will be based on the [fir
 
 Example:
 
-<img width="232" alt="image" src="https://github.com/RedHat-UX/red-hat-design-system/assets/1890950/1f8ad2a6-1111-40ab-b9cc-6017ef8d1537">
- | ⇨ | 
-<img width="232" alt="image" src="https://github.com/RedHat-UX/red-hat-design-system/assets/1890950/4ad17f65-074a-4a05-9ebd-0798775e66b9">
-
-Pikachu | | Raichu
 Planned release | | Unplanned feature release
+-- | -- | --
+<img width="232" alt="image" src="https://github.com/RedHat-UX/red-hat-design-system/assets/1890950/1f8ad2a6-1111-40ab-b9cc-6017ef8d1537">| ⇨ |<img width="232" alt="image" src="https://github.com/RedHat-UX/red-hat-design-system/assets/1890950/4ad17f65-074a-4a05-9ebd-0798775e66b9">
+Pikachu | | Raichu
 v 1.x | | v 1.(x+2)
 
 ### Why this is cool
