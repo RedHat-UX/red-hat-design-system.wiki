@@ -7,7 +7,7 @@ RHDS version 1 and its minor versions’ release names will be based on the [fir
 1. Planned releases will use the lowest level of each Pokémon in alphabetical order (see table below).
 2. Any subsequent releases, like hotfixes or unplanned feature releases will be named as the next evolution of the previous Pokémon species.
 
-Example:
+**Example:**
 
 | Planned release | | Unplanned feature release |
 | -- | -- | -- |
