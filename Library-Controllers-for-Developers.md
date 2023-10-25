@@ -120,7 +120,7 @@ As a HTML first design system, the only thing a page author has to be aware of i
 In the example above the `rh-card` is setting a `color-palette` of `darkest` for itself and all of its children.  The `rh-cta` element is a context **consumer** and will inherit the `darkest` color palette from its parent.
 
 ### Design
-The color context API's design allows us to get close to the future state implementation of the [style query proposal][style-container]. We designed the API surface to have little to no impact on the end user HTML when the [standard lands in all browsers](caniuse-sq).  We will be able to simply remove the javascript layer and replace it with CSS container style queries inside the components shadow CSS  roviding a clear and simple upgrade path for our users.
+The color context API's design allows us to get close to the future state implementation of the [style query proposal][style-container]. We designed the API surface to have little to no impact on the end user HTML when the [standard lands in all browsers][caniuse-sq].  We will be able to simply remove the javascript layer and replace it with CSS container style queries inside the components shadow CSS  roviding a clear and simple upgrade path for our users.
 
 **Future state:**
 ```html
