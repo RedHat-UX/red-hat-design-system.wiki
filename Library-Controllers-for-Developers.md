@@ -134,7 +134,7 @@ The color context API's design allows us to get close to the future state implem
 ```
 ```css
 /* rh-card.css */
-:host([color-palette="dark"]) {
+:host([color-palette="darkest"]) {
   --context: darkest;
 }
 /* rh-cta.css */
