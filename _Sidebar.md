@@ -10,8 +10,6 @@
 
 ## Developer Guidelines
 
-  [Accessibility](Accessibility-&-Inclusive-Design-Checklist)
-
   [Custom Elements](Custom-Elements-API-Style-Guide)
 
   [Shadow DOM](Shadow-DOM-Style-Guide)
