@@ -111,3 +111,18 @@ easier to find - simply navigate to the end of the file.
 
 ## JSDoc
 Moved to [JSDoc](JSDoc).
+
+
+## Delegates Focus
+
+```
+static readonly shadowRootOptions: ShadowRootInit = { ...LitElement.shadowRootOptions, delegatesFocus: true };
+```
+
+`delegatesFocus` will only apply focus to a shadowRoot owned object.  Slotted elements will not receive focus through delegation.  Use `focus()` override to target the slotted element.
+
+```
+focus() {
+  this.slottedEl.focus();
+}
+```
