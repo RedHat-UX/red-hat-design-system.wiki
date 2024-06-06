@@ -27,7 +27,7 @@ In Red Hat's design system, some elements have **variants**, which modify their 
 
 Custom elements are available as part of the RHDS figma library, as well as in the [`@rhds/elements`][pkg-elements] npm package.
 
-## Patterns
+### Patterns
 
 The highest level and most complex kind in Red Hat's design system are [Patterns][patterns]. These compose tokens and elements together along with HTML templates, guidelines, and accessibility requirements into complex user experiences. 
 
