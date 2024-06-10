@@ -21,7 +21,7 @@ Design tokens are available as part of the RHDS figma library, as well as in the
 
 ### Custom elements
 
-The next most fundamental kind in our design system are [custom elements][patterns]. These are [HTML elements][ce] defined by the design system authors, which accessibly express the intended designs, and enable design system users to implement patterns. Custom elements use design tokens (in the form of [CSS variables][css-var]), and combine them with [Shadow DOM][sd] [templates][template], [slots][slot], [CSS Shadow Parts][css-part], custom HTML attributes, and custom [DOM][dom] APIs like element properties, methods, and [events][events].
+The next most fundamental kind in our design system are [custom elements][elements]. These are [HTML elements][ce] defined by the design system authors, which accessibly express the intended designs, and enable design system users to implement patterns. Custom elements use design tokens (in the form of [CSS variables][css-var]), and combine them with [Shadow DOM][sd] [templates][template], [slots][slot], [CSS Shadow Parts][css-part], custom HTML attributes, and custom [DOM][dom] APIs like element properties, methods, and [events][events].
 
 In Red Hat's design system, some elements have **variants**, which modify their appearance, behaviour, or semantics depending on the specific, pre-defined `variant` attribute value. Elements, particularly those which contain other elements (e.g. `<rh-card>` or `<rh-surface>`) may also have a **color palette** controlled by the `color-palette` attribute, which accepts one or more of our color palette names as its value: `darkest`, `darker`, `dark`, `light`, `lighter`, or `lightest`.
 
