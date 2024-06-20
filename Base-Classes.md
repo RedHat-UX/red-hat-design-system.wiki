@@ -1,4 +1,4 @@
-# Deprecated
+# ⛔️ Deprecated ⛔️
 This page is deprecated.  RHDS no longer implements base classes from Patternfly as this page demonstrates
 
 
