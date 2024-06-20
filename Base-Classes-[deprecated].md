@@ -1,3 +1,10 @@
+# Deprecated
+This page is deprecated.  RHDS no longer implements base classes from Patternfly as this page demonstrates
+
+
+***
+
+
 <abbr title="Red Hat Design System">RHDS</abbr> is based on [PatternFly 
 Elements][pfe], which is itself based on the design specifications in 
 [PatternFly v4][v4]. Some RHDS are unique to RHDS, but most inherit in some way 
