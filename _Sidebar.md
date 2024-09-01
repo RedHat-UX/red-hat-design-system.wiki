@@ -24,6 +24,8 @@
 
   [Base Classes](Base-Classes)
 
+  [SSR](SSR)
+
 ## Contributor Guidelines
 
   [Pull Request Review](Pull-Request-Review-Guide)
