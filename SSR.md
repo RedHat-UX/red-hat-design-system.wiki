@@ -26,6 +26,10 @@ Konnor Rogers says:
 
 > I've found for conditionals based on isServer you need an hasUpdated check has well. The first hydration is very picky.
 
+Justin Fagnani says:
+
+> Oh, man... I see why this is now, but that's a pain. There's a first hydration data issue...
+
 ```js
 const _isServer = !this.hasUpdated && isServer
 
