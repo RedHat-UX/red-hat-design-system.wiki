@@ -43,7 +43,7 @@ It's also crucial for the first two render cycles to not override any of the sta
 Lit is quite good about collecting a component's `static styles` and including them in the server response, but we still encountered some styling issues.
 
 -   **Problem:** If base theme styles are not present in the document, components can render without their intended theme, causing a "flash" of unstyled or improperly styled content.
--   **Best Practice:** Our convention of using CSS `var()` calls with built-in fallbacks mitigated most FOUC issues. However, we must coordinate with teams using SSR to ensure that a base set of theme styles is always included in the host page.
+-   **Best Practice:** Our convention of using CSS `var()` calls with built-in fallbacks mitigated most FOUC issues. However, we must coordinate with teams using SSR to ensure that a [base set of theme styles](https://cdn.jsdelivr.net/npm/@rhds/tokens@3.0.1/css/default-theme.css) is always included in the host page.
 -   **Optimization:** We were able to optimize the payload by adding a step to minify the collected CSS strings during the SSR routine before they are inlined.
 
 ## 5. Complex Properties and State Serialization
