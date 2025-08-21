@@ -4,8 +4,12 @@ Red Hat Design System (RHDS) will have planned releases every quarter.
 ## Release naming
 RHDS version 1 and its minor versions’ release names will be based on the [first generation of Pokémon](https://pokemondb.net/evolution#evo-g1), using the following logic:
 
-1. Planned releases will use the original, unevolved form of each Pokémon in alphabetical order (see table below).
+1. Planned releases will use the original, unevolved form of each Pokémon starting in alphabetical order (see table below).
 2. Any subsequent releases, like hotfixes or unplanned feature releases will be named as the next evolution of the previous Pokémon species.
+
+**Edit, August 21, 2025:**
+
+We will begin naming each milestone/release as the "coolest" Pokémon for each letter in alphabetical order, similar to how storms are named. For example, Eevee will now follow Doduo.
 
 **Example:**
 
@@ -24,7 +28,7 @@ For example, if we are currently on version 1.0, and the next planned release wa
 
 Instead, we can name our first release (version 1.0), “RHDS Abra,” and our next planned release would be named “RHDS Bellsprout”—independent of a specific version number. This way, if an unplanned release of version 1.1 needed to go out before Bellsprout, it wouldn’t need to be renamed. And, following the naming logic above, version 1.1 would be named “RHDS Kadabra” since it’s the next evolution of the Abra Pokémon.
 
-## Table of Pokémon release names
+## Table of planned Pokémon release names
 
 | Order | Pokémon | 1st evolution | 2nd evolution
 | -- | -- | -- | --
@@ -38,58 +42,64 @@ Instead, we can name our first release (version 1.0), “RHDS Abra,” and our n
 | 8 | Cubone | Marowak |   |
 | 9 | Diglett | Dugtrio |   |
 | 10 | Doduo | Dodrio |   |
-| 11 | Dratini | Dragonair | Dragonite |
-| 12 | Drowzee | Hypno |   |
-| 13 | Eevee | Jolteon |   |
-| 14 | Ekans | Arbok |   |
-| 15 | Electabuzz |   |   |
-| 16 | Exeggcute | Exeggutor |   |
-| 17 | Gastly | Haunter | Gengar |
-| 18 | Geodude | Graveler | Golem |
-| 19 | Goldeen | Seaking |   |
-| 20 | Grimer | Muk |   |
-| 21 | Growlithe | Arcanine |   |
-| 22 | Horsea | Seadra |   |
-| 23 | Jigglypuff | Wigglytuff |   |
-| 24 | Jynx |   |   |
-| 25 | Kabuto | Kabutops |   |
-| 26 | Koffing | Weezing |   |
-| 27 | Krabby | Kingler |   |
-| 28 | Lickitung |   |   |
-| 29 | Machop | Machoke | Machamp |
-| 30 | Magikarp | Gyarados |   |
-| 31 | Magmar |   |   |
-| 32 | Magnemite | Magneton |   |
-| 33 | Mankey | Primeape |   |
-| 34 | Meowth | Persian |   |
-| 35 | Mr. Mime |   |   |
-| 36 | Nidoran | Nidorina | Nidoqueen |
-| 37 | Oddish | Gloom | Vileplume |
-| 38 | Omanyte | Omastar |   |
-| 39 | Onix |   |   |
-| 40 | Paras | Parasect |   |
-| 41 | Pikachu | Raichu |   |
-| 42 | Pidgey | Pidgeotto | Pidgeot |
-| 43 | Poliwag | Poliwhirl | Poliwrath |
-| 44 | Ponyta | Rapidash |  | 
-| 45 | Porygon |   |   |
-| 46 | Psyduck | Golduck |   |
-| 47 | Rattata | Raticate |   |
-| 48 | Rhyhorn | Rhydon |   |
-| 49 | Sandshrew | Sandslash |   |
-| 50 | Scyther |   |   |
-| 51 | Seel | Dewgong |   |
-| 52 | Shellder | Cloyster |   |
-| 53 | Slowpoke | Slowbro |   |
-| 54 | Snorlax |   |   |
-| 55 | Spearow | Fearow |   |
-| 56 | Squirtle | Wartortle | Blastoise |
-| 57 | Staryu | Starmie |   |
-| 58 | Tangela |   |   |
-| 59 | Tentacool | Tentacruel |   |
-| 60 | Tyrogue | Hitmonlee |   |
-| 61 | Weedle | Kakuna | Beedrill |
-| 62 | Venonat | Venomoth |   |
-| 63 | Voltorb | Electrode |   |
-| 64 | Vulpix | Ninetales |   |
-| 65 | Zubat | Golbat |  |
+| 11 | Eevee | Jolteon |   |
+| 12 | Growlithe | Arcanine |   |
+| 13 | Horsea | Seadra |   |
+| 14 | Jigglypuff | Wigglytuff |   |
+| 15 | Krabby | Kingler |   |
+| 16 | Lickitung |   |   |
+| 17 | Meowth | Persian |   |
+| 18 | Nidoran | Nidorina | Nidoqueen |
+| 19 | Oddish | Gloom | Vileplume |
+| 20 | Pikachu | Raichu |   |
+| 21 | Rhyhorn | Rhydon |   |
+| 22 | Snorlax |   |   |
+| 23 | Tangela |   |   |
+| 24 | Weedle | Kakuna | Beedrill |
+| 25 | Vulpix | Ninetales |   |
+| 26 | Zubat | Golbat |  |
+
+
+## Future Pokémon release names
+
+| Order | Pokémon | 1st evolution | 2nd evolution
+| -- | -- | -- | --
+| | Dratini | Dragonair | Dragonite |
+| | Drowzee | Hypno |   |
+| | Ekans | Arbok |   |
+| | Electabuzz |   |   |
+| | Exeggcute | Exeggutor |   |
+| | Gastly | Haunter | Gengar |
+| | Geodude | Graveler | Golem |
+| | Goldeen | Seaking |   |
+| | Grimer | Muk |   |
+| | Jynx |   |   |
+| | Kabuto | Kabutops |   |
+| | Koffing | Weezing |   |
+| | Machop | Machoke | Machamp |
+| | Magikarp | Gyarados |   |
+| | Magmar |   |   |
+| | Magnemite | Magneton |   |
+| | Mankey | Primeape |   |
+| | Mr. Mime |   |   |
+| | Omanyte | Omastar |   |
+| | Onix |   |   |
+| | Paras | Parasect |   |
+| | Pidgey | Pidgeotto | Pidgeot |
+| | Poliwag | Poliwhirl | Poliwrath |
+| | Ponyta | Rapidash |  | 
+| | Porygon |   |   |
+| | Psyduck | Golduck |   |
+| | Rattata | Raticate |   |
+| | Sandshrew | Sandslash |   |
+| | Scyther |   |   |
+| | Seel | Dewgong |   |
+| | Shellder | Cloyster |   |
+| | Slowpoke | Slowbro |   |
+| | Spearow | Fearow |   |
+| | Squirtle | Wartortle | Blastoise |
+| | Staryu | Starmie |   |
+| | Tentacool | Tentacruel |   |
+| | Tyrogue | Hitmonlee |   |
+| | Venonat | Venomoth |   |
+| | Voltorb | Electrode |   |
