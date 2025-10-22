@@ -43,7 +43,14 @@
 
 ## Slot Names
 
-- ✅ **DO** use "header" as a slot name
+Slots can be unnamed or named. To properly differentiate the API, please use appropriate names for slots when applicable.
+
+- ✅ **DO** use default slots without a slot name when no specific slot assignment is required.
+  ```html
+  <div id="#container">
+    <slot></slot>
+  </div>
+- ✅ **DO** use "header" as a slot name when slotting header-type content to convey semantic meaning.
   ```html
   <header part="header">
     <slot name="header"></slot>
